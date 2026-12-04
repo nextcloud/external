@@ -26,10 +26,10 @@ OC.L10N.register(
     "External sites" : "Externe Seiten",
     "__language_name__" : "Deutsch (Persönlich: Du)",
     "Add external sites to your Nextcloud navigation" : "Externe Seiten zur Nextcloud-Navigation hinzufügen",
-    "This application allows an admin to add additional links into the Nextcloud menus.\nFollowing a link, the external website appears in the Nextcloud frame.\nIt is also possible to add links only for a given language, device type or user group.\n\nMore information is available in the External sites documentation." : "Diese Anwendung ermöglicht es der Administration, zusätzliche Links in die Nextcloud-Menüs einzufügen.\nNach dem Anklicken eines Links erscheint die externe Website im Nextcloud-Frame.\nEs ist auch möglich, Links nur für eine bestimmte Sprache, einen Gerätetyp oder ein Benutzergruppe hinzuzufügen.\n\nWeitere Informationen findest du in der Dokumentation zu Externe Seiten.",
+    "This application allows an admin to add additional links into the Nextcloud menus.\nFollowing a link, the external website appears in the Nextcloud frame.\nIt is also possible to add links only for a given language, device type or user group.\n\nMore information is available in the External sites documentation." : "Diese Anwendung ermöglicht es der Administration, zusätzliche Links in die Nextcloud-Menüs einzufügen.\nNach dem Anklicken eines Links erscheint die externe Website im Nextcloud-Frame.\nEs ist auch möglich, Links nur für eine bestimmte Sprache, einen Gerätetyp oder eine Benutzergruppe hinzuzufügen.\n\nWeitere Informationen findest du in der Dokumentation zu \"Externe Seiten\".",
     "A JSON Web Token containing user´s email, uid and display name in its payload can be embedded into the link using the {jwt} placeholder. See the {linkstart}documentation{linkend} how to decode it." : "Ein JSON-Web-Token, das die E-Mail-Adresse, UID und den Anzeigenamen des Benutzers in seiner Nutzlast enthält, kann mithilfe des Platzhalters {jwt} in den Link eingebettet werden. Sieh in der {linkstart}Dokumentation{linkend} nach, wie es dekodiert wird.",
     "New site" : "Neue Seite",
-    "Uploading…" : "Lade hoch …",
+    "Uploading…" : "Lade hoch …",
     "Icon uploaded successfully" : "Symbol erfolgreich hochgeladen",
     "Icon could not be uploaded" : "Symbol konnte nicht hochgeladen werden",
     "Add a website directly to the app list in the top bar. This will be visible for all users and is useful to quickly reach other internally used web apps or important sites." : "Füge eine Internetseite zur Liste der Apps in die Leiste oben ein. Die Seite ist sichtbar für alle Benutzer. Dies ist nützlich zum Erreichen anderer internen Web-Anwendungen oder wichtiger Seiten.",
@@ -59,7 +59,7 @@ OC.L10N.register(
     "Failed to load admin config" : "Administrationseinstellungen konnten nicht geladen werden",
     "Select an icon" : "Wähle ein Icon",
     "This site does not allow embedding" : "Diese Seite erlaubt keine Einbindung",
-    "Reloading icon list…" : "Symbolliste wird neu geladen …",
+    "Reloading icon list…" : "Symbolliste wird neu geladen …",
     "The placeholders {email}, {uid}, {displayname}, {groups}, {language} and {locale} can be used and are filled with the user´s values to customize the links." : "Die Platzhalter {email}, {uid}, {displayname}, {groups}, {language} und {locale} können verwendet werden und werden mit den Benutzerdaten gefüllt, um die Links anzupassen."
 },
 "nplurals=2; plural=(n != 1);");
