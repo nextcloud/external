@@ -5,6 +5,10 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## 10.0.1 - 2026-12-08
+### Fixed
+- Uploading new icons
+
 ## 10.0.0 - 2026-08-24
 ### Changed
 - Require Nextcloud 35
