@@ -5,6 +5,10 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## 9.0.2 - 2026-12-08
+### Fixed
+- Uploading new icons
+
 ## 9.0.1 - 2026-05-18
 ### Fixed
 - Missing dependencies
