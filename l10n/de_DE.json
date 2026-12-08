@@ -55,7 +55,7 @@
     "All groups" : "Alle Gruppen",
     "Redirect" : "Weiterleiten",
     "Failed to load admin config" : "Administrationseinstellungen konnten nicht geladen werden",
-    "Select an icon" : "Wählen Sie ein Icon aus",
+    "Select an icon" : "Ein Icon auswählen",
     "This site does not allow embedding" : "Diese Seite erlaubt keine Einbindung",
     "Reloading icon list…" : "Symbolliste wird neu geladen…",
     "The placeholders {email}, {uid}, {displayname}, {groups}, {language} and {locale} can be used and are filled with the user´s values to customize the links." : "Die Platzhalter {email}, {uid}, {displayname}, {groups}, {language} und {locale} können verwendet werden und werden mit den Benutzerdaten gefüllt, um die Links anzupassen."
