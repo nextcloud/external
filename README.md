@@ -86,3 +86,13 @@ The app registers a capability, so clients can check that before making the actu
    </external>
    ...
 ```
+
+## Audit log
+
+When the `admin_audit` app is enabled, these actions are written to the audit log. On Nextcloud 36 and later each entry carries the operation id.
+
+| Operation | Logged when |
+| --- | --- |
+| `external.site.created` | An admin adds an external site (site id, URL template and groups) |
+| `external.site.updated` | An admin changes an external site (site id, URL template and groups) |
+| `external.site.deleted` | An admin deletes an external site |
