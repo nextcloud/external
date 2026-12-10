@@ -7,6 +7,7 @@ OC.L10N.register(
     "Remove site" : "Fjern nettstad",
     "Cancel" : "Cancel",
     "Save" : "Lagre",
+    "Icon" : "Ikon",
     "Language" : "Språk",
     "Groups" : "Grupper"
 },
