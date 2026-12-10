@@ -8,6 +8,7 @@ OC.L10N.register(
     "Icons" : "Ikone",
     "Cancel" : "Poništi",
     "Save" : "Sačuvaj",
+    "Icon" : "Ikona",
     "Language" : "Jezik",
     "Groups" : "Grupe"
 },
