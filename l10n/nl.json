@@ -35,7 +35,7 @@
     "When accessing the external site through the Nextcloud link, path parameters will be forwarded to the external site. So you can also create deep links (e.g. \"mycloud.com/external/1/pageA\" will lead to Nextcloud with the iframe pointed at \"externalsite.com/pageA\")." : "Bij toegang tot de externe site via de Nextcloud-link worden padparameters doorgestuurd naar de externe site. Je kunt dus ook deep links maken (bv. \"mycloud.com/external/1/pageA\" zal naar Nextcloud leiden met het iframe gericht op \"externalsite.com/pageA\").",
     "Name" : "Naam",
     "URL" : "URL",
-    "Configure site" : "Site instellen",
+    "Configure site" : "Site configureren",
     "Remove site" : "Site verwijderen",
     "Please note that some browsers will block displaying of sites via HTTP if you are running HTTPS." : "Let op dat sommige browsers HTTP-sites niet tonen als je HTTPS gebruikt.",
     "Furthermore please note that many sites these days disallow iframing due to security reasons." : "Let er ook op dat veel sites het gebruik van iframes wegens beveiligingsredenen tegengaan.",
