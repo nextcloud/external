@@ -11,7 +11,7 @@ OC.L10N.register(
     "Only in the iOS app" : "Nur in der iOS-App",
     "Only in the desktop client" : "Nur im Desktop-Client",
     "Only in the browser" : "Nur im Browser",
-    "The given label is invalid" : "Die eingegebene Kennzeichnung ist ungültig",
+    "The given label is invalid" : "Die eingegebene Bezeichnung ist ungültig",
     "The given URL is invalid" : "Die eingegebene URL ist ungültig",
     "The given language does not exist" : "Die eingegebene Sprache existiert nicht",
     "The given type is invalid" : "Der eingegebene Typ ist ungültig",
