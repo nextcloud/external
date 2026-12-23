@@ -7,6 +7,7 @@ OC.L10N.register(
     "Remove site" : "Buang laman",
     "Cancel" : "Cancel",
     "Save" : "Simpan",
+    "Icon" : "Ikon",
     "Language" : "Bahasa",
     "Groups" : "Kumpulan"
 },
