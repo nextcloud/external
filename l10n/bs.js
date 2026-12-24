@@ -6,6 +6,7 @@ OC.L10N.register(
     "URL" : "Url",
     "Cancel" : "Cancel",
     "Save" : "Spremi",
+    "Icon" : "Ikona",
     "Language" : "Jezik",
     "Groups" : "Grupe"
 },

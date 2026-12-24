@@ -8,6 +8,7 @@ OC.L10N.register(
     "Remove site" : "Site läschen",
     "Cancel" : "Cancel",
     "Save" : "Späicheren",
+    "Icon" : "Ikon",
     "Language" : "Sprooch",
     "Groups" : "Gruppen"
 },
