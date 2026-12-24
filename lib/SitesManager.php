@@ -10,6 +10,7 @@
 
 namespace OCA\External;
 
+use OCA\External\AuditLog\Operation;
 use OCA\External\Exceptions\GroupNotFoundException;
 use OCA\External\Exceptions\IconNotFoundException;
 use OCA\External\Exceptions\InvalidDeviceException;
@@ -18,6 +19,7 @@ use OCA\External\Exceptions\InvalidTypeException;
 use OCA\External\Exceptions\InvalidURLException;
 use OCA\External\Exceptions\LanguageNotFoundException;
 use OCA\External\Exceptions\SiteNotFoundException;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\Files\IAppData;
 use OCP\Files\NotFoundException;
 use OCP\Files\SimpleFS\ISimpleFile;
@@ -47,6 +49,7 @@ class SitesManager {
 		private readonly IFactory $languageFactory,
 		private readonly JWTManager $JWTManager,
 		private readonly IAppData $appData,
+		private readonly IEventDispatcher $eventDispatcher,
 	) {
 	}
 
@@ -235,6 +238,11 @@ class SitesManager {
 		];
 		$this->config->setValueString('external', 'sites', json_encode($sites, JSON_THROW_ON_ERROR));
 		$this->config->setValueInt('external', 'max_site', $id);
+		$this->eventDispatcher->dispatchTyped(Operation::SiteCreated->event('External site %s was created with URL %s for groups %s', [
+			'siteId' => $id,
+			'url' => $url,
+			'groups' => implode(', ', $groups),
+		]));
 
 		return $sites[$id];
 	}
@@ -319,6 +327,11 @@ class SitesManager {
 			'redirect' => $redirect,
 		];
 		$this->config->setValueString('external', 'sites', json_encode($sites, JSON_THROW_ON_ERROR));
+		$this->eventDispatcher->dispatchTyped(Operation::SiteUpdated->event('External site %s was updated with URL %s for groups %s', [
+			'siteId' => $id,
+			'url' => $url,
+			'groups' => implode(', ', $groups),
+		]));
 
 		return $sites[$id];
 	}
@@ -331,6 +344,9 @@ class SitesManager {
 
 		unset($sites[$id]);
 		$this->config->setValueString('external', 'sites', json_encode($sites, JSON_THROW_ON_ERROR));
+		$this->eventDispatcher->dispatchTyped(Operation::SiteDeleted->event('External site %s was deleted', [
+			'siteId' => $id,
+		]));
 	}
 
 	/**
