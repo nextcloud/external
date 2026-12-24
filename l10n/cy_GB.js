@@ -7,6 +7,7 @@ OC.L10N.register(
     "Icons" : "Eiconau",
     "Cancel" : "Cancel",
     "Save" : "Cadw",
+    "Icon" : "Eicon",
     "Language" : "Iaith",
     "Groups" : "Grwpiau",
     "Redirect" : "Ailgyfeirio"
