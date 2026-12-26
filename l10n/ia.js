@@ -8,6 +8,7 @@ OC.L10N.register(
     "Furthermore please note that many sites these days disallow iframing due to security reasons." : "Ulteriormente nota que multe sitos iste dies dishabilita iframing debite a motivationes de securitate.",
     "Cancel" : "Cancel",
     "Save" : "Salveguardar",
+    "Icon" : "Icone",
     "Language" : "Lingua",
     "Groups" : "Gruppos",
     "Select an icon" : "Selige un icone"
