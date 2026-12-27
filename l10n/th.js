@@ -27,6 +27,7 @@ OC.L10N.register(
     "Position" : "ตำแหน่ง",
     "Devices" : "อุปกรณ์",
     "Groups" : "กลุ่ม",
+    "All groups" : "กลุ่มทั้งหมด",
     "Redirect" : "เปลี่ยนเส้นทาง",
     "Select an icon" : "เลือกไอคอน"
 },
