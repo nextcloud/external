@@ -19,7 +19,7 @@
     "The site does not exist" : "Webbplatsen finns inte",
     "No file uploaded" : "Ingen fil har laddats upp",
     "Provided file is not an image" : "Den angivna filen är inte en bild",
-    "Provided image is not a square of 16, 24 or 32 pixels width" : "Den angivna bilden är inte kvadratisk med sidlängden 16, 24 eller 32 pixlar.",
+    "Provided image is not a square of 16, 24 or 32 pixels width" : "Den angivna bilden måste vara kvadratisk med sidlängden 16, 24 eller 32 pixlar.",
     "An error occurred while uploading the icon, please make sure the data directory is writable" : "Ett fel uppstod när ikonen laddades upp. Kontrollera att datamappen är skrivbar.",
     "External sites" : "Externa webbplatser",
     "__language_name__" : "Svenska",
