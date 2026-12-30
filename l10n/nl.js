@@ -22,7 +22,7 @@ OC.L10N.register(
     "No file uploaded" : "Geen bestand geüpload",
     "Provided file is not an image" : "Het aangeleverde bestand is geen afbeelding",
     "Provided image is not a square of 16, 24 or 32 pixels width" : "De opgegeven afbeelding is niet vierkant met zijden van 16, 24 of 32 pixels",
-    "An error occurred while uploading the icon, please make sure the data directory is writable" : "Er trad een fout op bij uploaden van het pictogram, zorg ervoor dat de datamap beschrijfbaar is",
+    "An error occurred while uploading the icon, please make sure the data directory is writable" : "Er is een fout opgetreden bij het uploaden van het pictogram, zorg ervoor dat de datamap beschrijfbaar is",
     "External sites" : "Externe sites",
     "__language_name__" : "Nederlands",
     "Add external sites to your Nextcloud navigation" : "Externe sites toevoegen aan je Nextcloud-navigatie",
