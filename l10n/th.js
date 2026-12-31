@@ -27,7 +27,7 @@ OC.L10N.register(
     "__language_name__" : "ไทย",
     "Add external sites to your Nextcloud navigation" : "เพิ่มไซต์ภายนอกในแถบนำทาง Nextcloud ของคุณ",
     "This application allows an admin to add additional links into the Nextcloud menus.\nFollowing a link, the external website appears in the Nextcloud frame.\nIt is also possible to add links only for a given language, device type or user group.\n\nMore information is available in the External sites documentation." : "แอปพลิเคชันนี้ให้ผู้ดูแลระบบเพิ่มลิงก์เพิ่มเติมในเมนูของ Nextcloud ได้\nเมื่อคลิกลิงก์ เว็บไซต์ภายนอกจะปรากฏในกรอบของ Nextcloud\nนอกจากนี้ยังเพิ่มลิงก์เฉพาะสำหรับภาษา ประเภทอุปกรณ์ หรือกลุ่มผู้ใช้ที่กำหนดได้\n\nดูข้อมูลเพิ่มเติมได้ในเอกสารประกอบของไซต์ภายนอก",
-    "A JSON Web Token containing user´s email, uid and display name in its payload can be embedded into the link using the {jwt} placeholder. See the {linkstart}documentation{linkend} how to decode it." : "สามารถฝัง JSON Web Token ที่มีอีเมล uid และชื่อที่แสดงของผู้ใช้ไว้ในลิงก์ได้โดยใช้ตัวยึดตำแหน่ง {jwt} ดูวิธีถอดรหัสได้ใน{linkstart}เอกสารประกอบ{linkend}",
+    "A JSON Web Token containing user´s email, uid and display name in its payload can be embedded into the link using the {jwt} placeholder. See the {linkstart}documentation{linkend} how to decode it." : "สามารถฝัง JSON Web Token ที่มีอีเมล uid และชื่อที่แสดงของผู้ใช้ไว้ในลิงก์ได้โดยใช้ตัวยึดตำแหน่ง {jwt} ดูวิธีถอดรหัสได้ใน {linkstart}เอกสารประกอบ{linkend}",
     "New site" : "ไซต์ใหม่",
     "Uploading…" : "กำลังอัปโหลด…",
     "Icon uploaded successfully" : "อัปโหลดไอคอนสำเร็จ",

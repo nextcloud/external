@@ -33,7 +33,7 @@ OC.L10N.register(
     "Icon uploaded successfully" : "S'ha pujat la icona correctament",
     "Icon could not be uploaded" : "No s'ha pogut pujar la icona",
     "Add a website directly to the app list in the top bar. This will be visible for all users and is useful to quickly reach other internally used web apps or important sites." : "Afegiu un lloc web directament a la llista d'aplicacions de la barra superior. Serà visible per a tots els usuaris i és útil per a accedir ràpidament a altres aplicacions web internes o llocs importants.",
-    "The placeholders {email}, {uid}, {displayname}, {groups}, {language} and {locale} can be used and are filled with the user's values to customize the links." : "Els marcadors de posició {email}, {uid}, {displayname}, {groups}, {language} i {locale} es poden utilitzar i s'omplen amb els valors de l'usuari per a personalitzar els enllaços.",
+    "The placeholders {email}, {uid}, {displayname}, {groups}, {language} and {locale} can be used and are filled with the user's values to customize the links." : "Es poden utilitzar els marcadors de posició {email}, {uid}, {displayname}, {groups}, {language} i {locale} i s'emplenen amb els valors de l'usuari per a personalitzar els enllaços.",
     "When accessing the external site through the Nextcloud link, path parameters will be forwarded to the external site. So you can also create deep links (e.g. \"mycloud.com/external/1/pageA\" will lead to Nextcloud with the iframe pointed at \"externalsite.com/pageA\")." : "Quan accediu al lloc extern mitjançant l'enllaç del Nextcloud, els paràmetres de camí es reenviaran al lloc extern. D'aquesta manera, també podeu crear enllaços profunds (p. ex., «mycloud.com/external/1/pàginaA» dirigirà al Nextcloud amb l'iframe a «llocextern.com/pàginaA»).",
     "Name" : "Nom",
     "URL" : "URL",
@@ -60,6 +60,6 @@ OC.L10N.register(
     "Select an icon" : "Seleccioneu una icona",
     "This site does not allow embedding" : "Aquest lloc no permet la incrustació",
     "Reloading icon list…" : "S'està recarregant la llista d'icones…",
-    "The placeholders {email}, {uid}, {displayname}, {groups}, {language} and {locale} can be used and are filled with the user´s values to customize the links." : "Els marcadors de posició {email}, {uid}, {displayname}, {groups}, {language} i {locale} es poden utilitzar i s'omplen amb els valors de l'usuari per personalitzar els enllaços."
+    "The placeholders {email}, {uid}, {displayname}, {groups}, {language} and {locale} can be used and are filled with the user´s values to customize the links." : "Es poden utilitzar els marcadors de posició {email}, {uid}, {displayname}, {groups}, {language} i {locale} i s'emplenen amb els valors de l'usuari per a personalitzar els enllaços."
 },
 "nplurals=2; plural=(n != 1);");
